@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.pyc
+*$py.class
+*.pyo
+*.pyd
+*.pyi
+*.so
+
+# Virtual Environment
+venv/
+.env/
+.venv/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# IDE and editor files
+*.swp
+*.swo
+*.swn
+*.tmp
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Configuration files (if not needed in repo)
+config.local.py
+.env
+
+# Images and media (optional: keep if you want them in the repo)
+# backdrop.jpeg
+# MathGestures.jpg
+
+# Other
+*.sqlite
+*.db
+*.lock
+
+# Ignore specific files if not needed
+*.pyc
